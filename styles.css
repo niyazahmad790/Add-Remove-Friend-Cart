@@ -1,0 +1,71 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+
+ body{
+    min-height: 100vh;
+    background-color: #ffffff;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#cart{
+    height: 400px;
+    width: 300px;
+    background-color:#F54927 ;
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+
+    
+}
+
+#cart img{
+    height: 50%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    margin: 20px;
+
+    
+
+}
+
+ #cart h1{
+    font-size: 15px;
+    margin: 10px 0%;
+    white-space: nowrap;
+    text-align: center;
+    
+}
+
+#cart h5{
+    font-size: 20px;
+    
+    margin: 10px;
+    
+
+}
+
+#cart button{
+border-radius: 5px;
+cursor: pointer;
+font-weight: 700;
+padding: 10px;
+border: none;
+/* margin-top: 40px; */
+}
+#cart #remove{
+    color: #ffffff;
+    background-color: black;
+
+}
